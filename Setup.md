@@ -27,7 +27,7 @@ sudo mount /dev/mmcblk0 /media/sdcard
 ```
 
 ### Add new user
-See [setup script]().
+See [setup script](https://github.com/scirelli/bbb-Notes/blob/main/setup.sh).
 
 
 ## References
