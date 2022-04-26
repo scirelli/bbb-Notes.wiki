@@ -6,11 +6,7 @@
   ```
 
 ## Setup
-### Add new user
-```
-sudo useradd -m cck --shell /bin/bash --create-home
-sudo passwd cck
-```
+
 
 ### Format sdcard
 ```
@@ -29,6 +25,10 @@ sudo mkfs.ext4 -F /dev/mmcblk0 # format the partition
 mkdir /media/sdcard
 sudo mount /dev/mmcblk0 /media/sdcard
 ```
+
+### Add new user
+See [setup script]().
+
 
 ## References
 * [No HDMI Output](https://forum.beagleboard.org/t/desktop-gone-after-sudo-apt-upgrade/30904/2)
