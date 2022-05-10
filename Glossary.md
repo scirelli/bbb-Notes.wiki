@@ -12,3 +12,7 @@ The role of the minor number is device dependent, and is handled internally with
 **LKM**:  
 loadable kernel module.
 <br/><br/>
+**Linux SBC**:  
+Linux single board computer.
+<br/><br/>
+
