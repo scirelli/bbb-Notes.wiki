@@ -9,6 +9,8 @@ Device drivers have an associated major and minor number. The major number is us
 **Device driver minor number**:  
 The role of the minor number is device dependent, and is handled internally within the driver.
 <br/><br/>
+**General Purpose Input/Outputs**: GPIOs
+<br/><br/>
 **LKM**:  
 loadable kernel module.
 <br/><br/>
