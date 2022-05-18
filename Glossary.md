@@ -36,3 +36,7 @@ A ktype is the type of the object that the kobject is embedded within. It contro
 **kset**:  
 A kset is a group of kobjects that can be of different ktypes. A kset of kobjects can be thought of as a sysfs directory that contains a collection of sub-directories (kobjects).
 <br/><br/>
+**size_t, ssize_t**:  
+The size_t type is used to represent the size of objects in memory.
+The ssize_t is the same as size_t, but is a signed type - read ssize_t as "signed size_t". ssize_t is able to represent the number -1, which is returned by several system calls and library functions as a way to indicate error.
+<br/><br/>
