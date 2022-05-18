@@ -13,3 +13,4 @@
 * [kobject](https://www.kernel.org/doc/Documentation/kobject.txt)
 * [module_param](https://docs.huihoo.com/doxygen/linux/kernel/3.7/moduleparam_8h.html#abbf8d03e94188bad19d66b79dc261ee5)
 * [Macros in C](https://techvidvan.com/tutorials/macros-in-c)
+* [__ATTR_WO](https://elixir.bootlin.com/linux/latest/source/include/linux/sysfs.h#L133)
