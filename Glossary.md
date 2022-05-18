@@ -27,4 +27,6 @@ Virtual File System
 **Sysfs**:  
 Is a memory-based file system that provides a mechanism to export kernel data structures, attributes, and linkages to Linux user space.
 <br/><br/>
-
+**kobject**:  
+A kobject is a struct that consists of a name, a reference count, a type, a sysfs representation, and a pointer to a parent object. Importantly, kobjects are not useful on their own, rather they are embedded within other data structures and used to control access. This is similar to the object-oriented concept of generalized top-level parent classes (e.g., such as the Object class in Java, or the QObject class in Qt).
+<br/><br/>
