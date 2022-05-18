@@ -24,3 +24,7 @@ Linux single board computer.
 **VFS**:  
 Virtual File System 
 <br/><br/>
+**Sysfs**:  
+Is a memory-based file system that provides a mechanism to export kernel data structures, attributes, and linkages to Linux user space.
+<br/><br/>
+
