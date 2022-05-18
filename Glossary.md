@@ -30,3 +30,9 @@ Is a memory-based file system that provides a mechanism to export kernel data st
 **kobject**:  
 A kobject is a struct that consists of a name, a reference count, a type, a sysfs representation, and a pointer to a parent object. Importantly, kobjects are not useful on their own, rather they are embedded within other data structures and used to control access. This is similar to the object-oriented concept of generalized top-level parent classes (e.g., such as the Object class in Java, or the QObject class in Qt).
 <br/><br/>
+**ktype**:  
+A ktype is the type of the object that the kobject is embedded within. It controls what happens when the object is created and destroyed.
+<br/><br/>
+**kset**:  
+A kset is a group of kobjects that can be of different ktypes. A kset of kobjects can be thought of as a sysfs directory that contains a collection of sub-directories (kobjects).
+<br/><br/>
