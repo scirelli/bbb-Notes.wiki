@@ -1,5 +1,6 @@
 * [The Linux Kernel Module Programming Guide - 2007](https://tldp.org/LDP/lkmpg/2.6/html/index.html)
 * [Linux Kernel Development Second Edition - 2005](http://books.gigatux.nl/mirror/kerneldevelopment/0672327201/toc.html)
+* [[Linux Kernel Development](https://devarea.com/linux-kernel-development-kernel-module-parameters/)](https://devarea.com/linux-kernel-development-kernel-module-parameters/)
 * [VFS Objects and Their Data Structures](http://books.gigatux.nl/mirror/kerneldevelopment/0672327201/ch12lev1sec6.html)
 * [VFS](https://www.kernel.org/doc/Documentation/filesystems/vfs.txt)
 * [Writing a Linux Kernel Module](http://derekmolloy.ie/writing-a-linux-kernel-module-part-2-a-character-device/)
@@ -10,3 +11,4 @@
 * [irqreturn_t](https://docs.huihoo.com/doxygen/linux/kernel/3.7/tools_2virtio_2linux_2virtio_8h.html#ac994ac3cabeec5dfa2e596bad98f2bb3)
 * [irq_handler_t](https://docs.huihoo.com/doxygen/linux/kernel/3.7/include_2linux_2interrupt_8h.html)
 * [kobject](https://www.kernel.org/doc/Documentation/kobject.txt)
+* [module_param](https://docs.huihoo.com/doxygen/linux/kernel/3.7/moduleparam_8h.html#abbf8d03e94188bad19d66b79dc261ee5)
